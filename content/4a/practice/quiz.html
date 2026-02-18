@@ -1,0 +1,105 @@
+<h2>Quiz – Test Your Understanding</h2>
+
+<h3>Quiz 1: COGS Growth vs Revenue</h3>
+<p><strong>Question:</strong> If COGS grows faster than revenue, does gross margin go up or down?</p>
+
+<div class="quiz-choices">
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz1" value="incorrect" onclick="showQuizResult('quiz1', false)"> Up
+    </label>
+  </div>
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz1" value="correct" onclick="showQuizResult('quiz1', true)"> Down
+    </label>
+  </div>
+</div>
+
+<div id="quiz1-result" class="quiz-result" style="display:none;">
+  <p id="quiz1-feedback"></p>
+  <p><strong>Follow-up:</strong> Who has seen this in their own programme recently? What quick action could reverse the trend?</p>
+</div>
+
+<hr style="margin: 20px 0;">
+
+<h3>Quiz 2: Net Profit Definition</h3>
+<p><strong>Question:</strong> True or False — Net profit equals revenue minus all expenses.</p>
+
+<div class="quiz-choices">
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz2" value="incorrect" onclick="showQuizResult('quiz2', false)"> False
+    </label>
+  </div>
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz2" value="correct" onclick="showQuizResult('quiz2', true)"> True
+    </label>
+  </div>
+</div>
+
+<div id="quiz2-result" class="quiz-result" style="display:none;">
+  <p id="quiz2-feedback"></p>
+  <p><strong>Follow-up:</strong> Which expense group surprised you most when first reading a P&amp;L? How would you explain that group in plain language?</p>
+</div>
+
+<hr style="margin: 20px 0;">
+
+<h3>Quiz 3: Overhead Indicator Ratio</h3>
+<p><strong>Question:</strong> Which ratio flags rising overhead fastest — gross margin, operating margin, or net margin?</p>
+
+<div class="quiz-choices">
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz3" value="incorrect" onclick="showQuizResult('quiz3', false)"> Gross margin
+    </label>
+  </div>
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz3" value="incorrect" onclick="showQuizResult('quiz3', false)"> Net margin
+    </label>
+  </div>
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz3" value="correct" onclick="showQuizResult('quiz3', true)"> Operating margin
+    </label>
+  </div>
+</div>
+
+<div id="quiz3-result" class="quiz-result" style="display:none;">
+  <p id="quiz3-feedback"></p>
+  <p><strong>Follow-up:</strong> What healthy operating-margin target does your team use? Would that differ for a grant-funded project?</p>
+</div>
+
+<script>
+function showQuizResult(quizId, isCorrect) {
+  const resultDiv = document.getElementById(quizId + "-result");
+  const feedbackDiv = document.getElementById(quizId + "-feedback");
+  
+  let feedback = "";
+  
+  if (quizId === "quiz1") {
+    if (isCorrect) {
+      feedback = "<strong style='color: green;'>✓ Correct!</strong> This is the correct answer because when COGS grows faster than revenue, the cost share increases, shrinking the gross margin percentage. Gross margin = (Revenue - COGS) / Revenue, so higher COGS reduces the numerator.";
+    } else {
+      feedback = "<strong style='color: red;'>✗ Incorrect!</strong> The correct answer is <strong>Down</strong> because Gross margin = (Revenue - COGS) / Revenue. When COGS grows faster than revenue, the cost share increases, shrinking the gross margin percentage.";
+    }
+  } else if (quizId === "quiz2") {
+    if (isCorrect) {
+      feedback = "<strong style='color: green;'>✓ Correct!</strong> This is the correct answer because net profit is calculated as revenue minus all expenses including COGS, operating expenses, interest, and taxes. It represents the bottom line after all costs and charges.";
+    } else {
+      feedback = "<strong style='color: red;'>✗ Incorrect!</strong> The correct answer is <strong>True</strong> because net profit is revenue minus all expenses including COGS (cost of goods sold), operating expenses, interest expense, and taxes. It is the true bottom-line profit.";
+    }
+  } else if (quizId === "quiz3") {
+    if (isCorrect) {
+      feedback = "<strong style='color: green;'>✓ Correct!</strong> This is the correct answer because operating margin isolates running costs (COGS and operating expenses) before interest and taxes, making it the clearest overhead indicator. It shows how efficiently the core business is run.";
+    } else {
+      feedback = "<strong style='color: red;'>✗ Incorrect!</strong> The correct answer is <strong>Operating margin</strong> because it isolates running costs before interest and taxes, making it the clearest overhead indicator. Gross margin misses operating expenses entirely, while net margin is diluted by interest and tax effects.";
+    }
+  }
+  
+  feedbackDiv.innerHTML = feedback;
+  resultDiv.style.display = 'block';
+}
+</script>

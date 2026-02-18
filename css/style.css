@@ -1,0 +1,179 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  max-width: 240px;
+  background: #1e3a8a;
+  color: #e0e7ff;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 2px solid #0f172a;
+}
+
+.sidebar h2 {
+  color: #c7d2fe;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  padding-top: 15px;
+  border-top: 1px solid #3730a3;
+}
+
+.sidebar h2:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.sidebar .nav-main { list-style: none; padding: 0; margin: 0; }
+.sidebar .nav-main > li { 
+  padding: 12px 15px; 
+  cursor: pointer; 
+  font-size: 14px !important; 
+  font-weight: 600 !important;
+  color: #c7d2fe;
+  margin: 5px 0;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.sidebar .nav-main > li.has-submenu { 
+  font-size: 14px !important; 
+  font-weight: 600 !important;
+  white-space: normal;
+}
+.sidebar .nav-main > li:hover { 
+  background: #3730a3;
+  color: #e0e7ff;
+}
+.sidebar .nav-submenu { 
+  list-style: none; 
+  padding-left: 20px; 
+  margin: 8px 0 12px 0;
+}
+.sidebar .nav-submenu li { 
+  padding: 8px 12px; 
+  cursor: pointer; 
+  font-size: 12px; 
+  font-weight: 500;
+  color: #a5b4fc;
+  margin: 3px 0;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+}
+.sidebar .nav-submenu li:hover { 
+  background: #312e81;
+  color: #e0e7ff;
+}
+.sidebar .nav-submenu li.active { 
+  background: #4f46e5;
+  color: white;
+  font-weight: 600;
+}
+
+.sidebar .hint {
+  color: #818cf8;
+  font-size: 12px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #3730a3;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  background: #f5f3ff;
+  color: #2d1b69;
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+  color: #1e1b4b;
+}
+
+.content p,
+.content li,
+.content td {
+  color: #2d1b69;
+  line-height: 1.6;
+}
+
+/* Quiz styling */
+.quiz-choices {
+  margin: 15px 0 20px 0;
+}
+
+.quiz-option {
+  margin: 10px 0;
+  padding: 12px;
+  border: 2px solid #81c784;
+  border-radius: 5px;
+  background-color: #f1f8f6;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quiz-option:hover {
+  border-color: #2e7d32;
+  background-color: #c8e6c9;
+}
+
+.quiz-option label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin: 0;
+  color: #1b5e20;
+}
+
+.quiz-option input[type="radio"] {
+  margin-right: 10px;
+  cursor: pointer;
+  accent-color: #2e7d32;
+}
+
+.quiz-result {
+  margin-top: 15px;
+  padding: 15px;
+  border-left: 4px solid #2e7d32;
+  background-color: #e8f5e9;
+  border-radius: 4px;
+}
+
+.quiz-result p {
+  margin: 8px 0;
+  color: #1b5e20;
+}
+
+/* Concepts section - smaller font for concept definitions */
+.content h1:first-child {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.content h1:first-child ~ h2,
+.content h1:first-child ~ p {
+  font-size: 13px;
+}
+
+.content h1:first-child ~ h2 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 14px;
+  margin-bottom: 8px;
+}

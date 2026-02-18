@@ -1,0 +1,113 @@
+<h2>Quiz – Test Your Understanding</h2>
+
+<h3>Quiz 1: Operating Section Belongs to Cash-Flow or Income Statement</h3>
+<p><strong>Question:</strong> The Operating section belongs to which statement?</p>
+<div class="quiz-choices">
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz1" value="incorrect" onclick="showQuizResult('quiz1', false)"> Income Statement
+    </label>
+  </div>
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz1" value="correct" onclick="showQuizResult('quiz1', true)"> Cash-Flow Statement
+    </label>
+  </div>
+</div>
+<div id="quiz1-result" class="quiz-result" style="display:none;">
+  <p id="quiz1-feedback"></p>
+  <p><strong>Why it matters:</strong> Why does mixing them confuse decision-makers? Share one recent example you saw.</p>
+</div>
+
+<hr style="margin: 20px 0;">
+
+<h3>Quiz 2: If Accounts Receivable Rises, Does Cash Go Up or Down</h3>
+<p><strong>Question:</strong> If Accounts Receivable (AR) rises, does cash go up or down?</p>
+<div class="quiz-choices">
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz2" value="incorrect" onclick="showQuizResult('quiz2', false)"> Up
+    </label>
+  </div>
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz2" value="correct" onclick="showQuizResult('quiz2', true)"> Down
+    </label>
+  </div>
+</div>
+<div id="quiz2-result" class="quiz-result" style="display:none;">
+  <p id="quiz2-feedback"></p>
+  <p><strong>Reflect:</strong> What real event made your AR jump last quarter? How did you respond?</p>
+</div>
+
+<hr style="margin: 20px 0;">
+
+<h3>Quiz 3: Current Ratio Below 1 Means</h3>
+<p><strong>Question:</strong> Current ratio below 1 means which is bigger?</p>
+<div class="quiz-choices">
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz3" value="incorrect" onclick="showQuizResult('quiz3', false)"> Assets bigger
+    </label>
+  </div>
+  <div class="quiz-option">
+    <label>
+      <input type="radio" name="quiz3" value="correct" onclick="showQuizResult('quiz3', true)"> Liabilities bigger
+    </label>
+  </div>
+</div>
+<div id="quiz3-result" class="quiz-result" style="display:none;">
+  <p id="quiz3-feedback"></p>
+  <p><strong>Apply:</strong> Name one step to lift the ratio within 30 days. Post your idea now.</p>
+</div>
+
+<script>
+function showQuizResult(quizId, isCorrect) {
+  const resultDiv = document.getElementById(quizId + "-result");
+  const feedbackDiv = document.getElementById(quizId + "-feedback");
+  let feedback = "";
+  
+  if (quizId === "quiz1") {
+    if (isCorrect) {
+      feedback = "<strong style='color: green;'>✓ Correct!</strong> The answer is <strong>Cash-Flow Statement</strong>. The operating section shows cash generated from day-to-day business activities.";
+    } else {
+      feedback = "<strong style='color: red;'>✗ Incorrect.</strong> The correct answer is <strong>Cash-Flow Statement</strong>. The operating section shows cash generated from day-to-day business activities.";
+    }
+  } else if (quizId === "quiz2") {
+    if (isCorrect) {
+      feedback = "<strong style='color: green;'>✓ Correct!</strong> The answer is <strong>Down</strong>—cash is tied up in invoices. Rising AR means more credit sales not yet collected.";
+    } else {
+      feedback = "<strong style='color: red;'>✗ Incorrect.</strong> The correct answer is <strong>Down</strong>—cash is tied up in invoices. Rising AR means more credit sales not yet collected.";
+    }
+  } else if (quizId === "quiz3") {
+    if (isCorrect) {
+      feedback = "<strong style='color: green;'>✓ Correct!</strong> The answer is <strong>Liabilities bigger</strong>—this signals cash risk ahead. Current liabilities exceed current assets.";
+    } else {
+      feedback = "<strong style='color: red;'>✗ Incorrect.</strong> The correct answer is <strong>Liabilities bigger</strong>—this signals cash risk ahead. Current liabilities exceed current assets.";
+    }
+  }
+  
+  feedbackDiv.innerHTML = feedback;
+  resultDiv.style.display = 'block';
+}
+</script>
+
+<style>
+.quiz-choices {
+  margin: 15px 0;
+}
+.quiz-option {
+  margin: 10px 0;
+}
+.quiz-option label {
+  cursor: pointer;
+  font-size: 16px;
+}
+.quiz-result {
+  margin-top: 15px;
+  padding: 12px;
+  border-left: 4px solid #3730a3;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+}
+</style>

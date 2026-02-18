@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Module 4A & 4B</title>
+  <link rel="stylesheet" href="css/style.css?v=13">
+</head>
+<body tabindex="0">
+
+<div class="container">
+
+  <aside class="sidebar">
+    <h2 class="module-title" data-section="module-4a-title" style="cursor: pointer;">Module 4A</h2>
+    <ul class="nav-main">
+      <li data-section="4a/intro">A. Introduction</li>
+      <li data-section="4a/concepts" class="has-submenu">
+        B. Key Concepts
+        <ul class="nav-submenu">
+          <li data-section="4a/concepts/income-statement-flow">Income Statement Flow</li>
+          <li data-section="4a/concepts/gross-net-margins">Gross and Net Margins</li>
+          <li data-section="4a/concepts/trend-ratio-analysis">Trend and Ratio Analysis</li>
+          <li data-section="4a/concepts/cost-structure-drivers">Cost Structure and Performance Drivers</li>
+          <li data-section="4a/concepts/acf-reporting-lines">ACF Reporting Lines</li>
+        </ul>
+      </li>
+      <li data-section="4a/tools" class="has-submenu">
+        C. Tools & Methods
+        <ul class="nav-submenu">
+          <li data-section="4a/tools/financial-flow-margin">Financial Flow and Margin Diagnostics</li>
+          <li data-section="4a/tools/trend-ratio-monitoring">Trend and Ratio Monitoring</li>
+          <li data-section="4a/tools/cost-structure-growth">Cost Structure and Growth Sensitivity Analysis</li>
+          <li data-section="4a/tools/activity-based-cost">Activity-Based Cost Attribution and Accountability</li>
+
+      <li data-section="4a/practice" class="has-submenu">D. Practice
+        <ul class="nav-submenu">
+          <li data-section="4a/practice/exercise">Exercise</li>
+          <li data-section="4a/practice/solutions">Solutions</li>
+          <li data-section="4a/practice/quiz">Quiz</li>
+        </ul>
+      </li>
+      <li data-section="4a/wrap">E. Wrap-up</li>
+    </ul>
+
+    <hr style="border: 0; border-top: 2px solid #3730a3; margin: 30px 0;">
+
+    <h2 class="module-title" data-section="module-4b-title" style="cursor: pointer;">Module 4B</h2>
+    <ul class="nav-main">
+      <li data-section="4b/intro">A. Introduction</li>
+      <li data-section="4b/concepts" class="has-submenu">
+        B. Key Concepts
+        <ul class="nav-submenu">
+          <li data-section="4b/concepts/cash-flow-structure">Cash-Flow Structure</li>
+          <li data-section="4b/concepts/profit-to-operating-cash">From Profit to Operating Cash</li>
+          <li data-section="4b/concepts/working-capital-cycle">Working-Capital Cycle</li>
+          <li data-section="4b/concepts/liquidity-monitoring">Liquidity Monitoring</li>
+        </ul>
+      </li>
+      <li data-section="4b/tools" class="has-submenu">
+        C. Tools & Methods
+        <ul class="nav-submenu">
+          <li data-section="4b/tools/cash-flow-categories">Cash-Flow Categories Cheat Sheet</li>
+          <li data-section="4b/tools/operating-cash-calculator">Operating Cash Calculator</li>
+          <li data-section="4b/tools/working-capital-lever-map">Working-Capital Lever Map</li>
+          <li data-section="4b/tools/liquidity-quick-check">Liquidity Quick-Check Toolkit</li>
+
+        </ul>
+      </li>
+      <li data-section="4b/practice" class="has-submenu">D. Practice
+        <ul class="nav-submenu">
+          <li data-section="4b/practice/exercise">Exercise</li>
+          <li data-section="4b/practice/solutions">Solutions</li>
+          <li data-section="4b/practice/quiz">Quiz</li>
+        </ul>
+      </li>
+      <li data-section="4b/wrap">E. Wrap-up</li>
+    </ul>
+    <p class="hint">Navigate using the menu</p>
+  </aside>
+
+  <main class="content" id="content">
+    <h1>Module 4A & Module 4B</h1>
+    <p>Select a section from the left to begin.</p>
+  </main>
+
+</div>
+
+<script src="js/app.js?v=19"></script>
+</body>
+</html>
